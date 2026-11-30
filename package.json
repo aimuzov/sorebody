@@ -35,7 +35,7 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@aimuzov/infra-site-kit": "github:aimuzov/infra-site-kit#661bf5760d9fda3c0ba6bd35ddb4cbb4537aa929",
+		"@aimuzov/infra-site-kit": "github:aimuzov/infra-site-kit#3cf9e5df9e75d8afefbed09cac196e3784a2a4a9",
 		"@astrojs/check": "0.9.12",
 		"@astrojs/markdown-satteri": "0.4.5",
 		"@astrojs/sitemap": "3.7.4",
